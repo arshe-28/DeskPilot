@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeskPilot</title><link rel="stylesheet" href="/static/styles.css"></head>
+<body><main class="shell">
+<header><div class="brand-mark">D</div><div><h1>DeskPilot</h1><p class="subtitle">Your desktop, with a copilot.</p></div><span id="status" class="status">Checking model…</span></header>
+<section class="intro"><p class="eyebrow">OPEN-SOURCE DESKTOP AGENT · MVP</p><h2>Tell me what you'd like to do.</h2>
+<p>DeskPilot inspects a screenshot and proposes actions. You review and approve before anything is clicked or typed.</p></section>
+<section class="panel"><label for="instruction">Your instruction</label>
+<textarea id="instruction" rows="3" placeholder="Example: Open Notepad and type Hello from DeskPilot."></textarea>
+<div class="controls"><button id="planBtn" class="primary">Inspect &amp; plan</button><button id="stopBtn" class="danger">Stop</button></div></section>
+<section class="panel"><div class="result-head"><h3>Proposed plan</h3><span id="screenInfo"></span></div>
+<p id="summary" class="muted">No plan yet.</p><ol id="actions"></ol><div class="controls">
+<button id="executeBtn" disabled>Approve &amp; execute</button><span id="message" class="muted" role="status"></span></div></section>
+<footer>Local screen capture · Explicit approval · No screenshot storage by default</footer>
+</main><script src="/static/app.js"></script></body></html>
